@@ -483,7 +483,7 @@ bool useLUX  = false;  // Enable light sensor
 
 ## Author
 
-**Federico Brunella** - Firmware Development
+**Angjelo Libofsha** - Firmware Development
 Developed for the **Bosch Future Mobility Challenge 2025**
 
 ---
@@ -491,3 +491,4 @@ Developed for the **Bosch Future Mobility Challenge 2025**
 ## License
 
 This project was developed for the BFMC 2025 competition.
+

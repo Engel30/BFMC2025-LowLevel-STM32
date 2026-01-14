@@ -1,0 +1,34 @@
+# Build outputs
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+*.launch
+
+# Compiled files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+
+# IDE
+.metadata/
+*.pyc
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# Claude Code
+.claude/
+
+# Old files
+oldREADME.md
